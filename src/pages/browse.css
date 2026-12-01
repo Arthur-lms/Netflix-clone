@@ -1,0 +1,11 @@
+.browse {
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+.browse__title {
+  padding: 0 4%;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+}

@@ -1,0 +1,47 @@
+.search {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 3rem;
+}
+
+.search__header {
+  padding: 0 4%;
+  margin-bottom: 2rem;
+}
+
+.search__title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.search__message {
+  padding: 2rem 4%;
+  color: #808080;
+  font-size: 1.125rem;
+}
+
+.search__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 0 4%;
+}
+
+@media (min-width: 640px) {
+  .search__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .search__grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .search__grid { grid-template-columns: repeat(5, 1fr); }
+}
+
+@media (min-width: 1280px) {
+  .search__grid { grid-template-columns: repeat(6, 1fr); }
+}
